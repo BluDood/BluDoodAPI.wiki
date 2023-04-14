@@ -19,6 +19,8 @@ In your Discord client, head over to the Advanced tab in Settings, and enable "D
 Now, right click your user on any message and click "Copy User ID".
 <br>
 Then, paste it into your .env file as follows:
+```
 DISCORD_USER_ID=your_user_id
+```
 
 That's it! The `/discord` endpoint should be enabled the next time you restart the server, and should display your current activity and user info.
