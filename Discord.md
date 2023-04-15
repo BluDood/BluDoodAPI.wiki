@@ -7,6 +7,8 @@ Head over to https://discord.com/developers/applications and click "New Applicat
 <br>
 Click the "Bot" tab, and click "Add Bot"
 <br>
+Under Privileged Gateway Intents, enable "PRESENCE INTENT".
+<br>
 Under "Token", click the "Copy" button. This is your Discord bot token.
 <br>
 You can now paste it into your .env file:
