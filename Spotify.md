@@ -1,16 +1,19 @@
 # Setting up environment variables for Spotify
-If you would like to enable the `/spotify` endpoint, you'll have to do some steps to set it up.
+If you would like to enable the `/spotify` and `/ws` endpoints, you'll have to do some steps to set them up.
 
 ## Steps
-### Run the Spotify setup command
-After cloning the repository, you can execute the `npm run spotify` command to get a step-by-step
-guide for getting a Spotify refresh token.
+### Getting your `sp_dc` cookie
+This is required to get a "user" token, which is needed for live fetching of player status.
+
+1. Open https://open.spotify.com and log in if you haven't already
+2. Open DevTools in your browser (usually CTRL+SHIFT+I)
+3. Go to `Storage` (Firefox), or `Application` (Chrome/derivatives)
+3. Go to `Cookies`, `https://open.spotify.com`, and search up `sp_dc`
+4. Copy the value
 
 ### Configure the environment variables
-Once you've completed the Spotify setup, you can configure the environment variables as such:
+Once you've retreived your `sp_dc` cookie, put it in your `.env` file like so:
 ```
-SPOTIFY_REFRESH_TOKEN=your_refresh_token
-SPOTIFY_CLIENT_ID=your_client_id
-SPOTIFY_CLIENT_SECRET=your_client_secret
+SPOTIFY_DC=your_cookie
 ```
-Restart the API if it's already running, and the `/spotify` endpoint should be available!
+Restart the API if it's already running, and the `/spotify` endpoint should be available! You can also now get live updates by listening to the `/ws` WebSocket endpoint.
