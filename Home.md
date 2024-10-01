@@ -1,8 +1,5 @@
-Welcome to the BluDoodAPI wiki!
-
-## Setup instructions
-
-[Spotify](Spotify)<br>
-[Discord](Discord)<br>
-[Contact](Contact)<br>
-[Avatar](Avatar)
+## Setup instructions for the...
+### [Avatar endpoint](Avatar)
+### [Contact endpoint](Contact)
+### [Discord endpoint](Discord)
+### [Spotify endpoint](Spotify)
