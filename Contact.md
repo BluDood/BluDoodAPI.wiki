@@ -13,9 +13,9 @@ DISCORD_WEBHOOK=webhook_url
 ```
 
 ## Optional: Receive pings for new messages
-In your Discord client, head over to the Advanced tab in Settings, and enable "Developer Mode".
-Now, right click your user on any message and click "Copy User ID".
-Then, paste it into your .env file as follows:
+1. In your Discord client, head over to the Advanced tab in Settings, and enable "Developer Mode".
+2. Now, click on your profile in the lower left, and click "Copy User ID"
+3. Then, paste it into your .env file as follows:
 ```
 DISCORD_USER_ID=your_user_id
 ```
